@@ -1,2 +1,1 @@
-# Ai-guessing-hangman
-I guesses hangman
+![CodeRabbit Pull Request Reviews](https://img.shields.io/coderabbit/prs/github/Cosmic-Kitten/Ai-guessing-hangman?utm_source=oss&utm_medium=github&utm_campaign=Cosmic-Kitten%2FAi-guessing-hangman&labelColor=171717&color=FF570A&link=https%3A%2F%2Fcoderabbit.ai&label=CodeRabbit+Reviews)
